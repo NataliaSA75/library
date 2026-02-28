@@ -1,0 +1,140 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ivanov-AS.NATK\\Desktop\\PersonalLibrary\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{888CB55D-C445-44DC-AC2B-631AD7A32737}|PersonalLibrary\\PersonalLibrary.csproj|c:\\users\\ivanov-as.natk\\desktop\\personallibrary\\personallibrary\\models\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{888CB55D-C445-44DC-AC2B-631AD7A32737}|PersonalLibrary\\PersonalLibrary.csproj|solutionrelative:personallibrary\\models\\bookrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{888CB55D-C445-44DC-AC2B-631AD7A32737}|PersonalLibrary\\PersonalLibrary.csproj|c:\\users\\ivanov-as.natk\\desktop\\personallibrary\\personallibrary\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{888CB55D-C445-44DC-AC2B-631AD7A32737}|PersonalLibrary\\PersonalLibrary.csproj|solutionrelative:personallibrary\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{888CB55D-C445-44DC-AC2B-631AD7A32737}|PersonalLibrary\\PersonalLibrary.csproj|c:\\users\\ivanov-as.natk\\desktop\\personallibrary\\personallibrary\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{888CB55D-C445-44DC-AC2B-631AD7A32737}|PersonalLibrary\\PersonalLibrary.csproj|solutionrelative:personallibrary\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{888CB55D-C445-44DC-AC2B-631AD7A32737}|PersonalLibrary\\PersonalLibrary.csproj|c:\\users\\ivanov-as.natk\\desktop\\personallibrary\\personallibrary\\bookwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{888CB55D-C445-44DC-AC2B-631AD7A32737}|PersonalLibrary\\PersonalLibrary.csproj|solutionrelative:personallibrary\\bookwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{888CB55D-C445-44DC-AC2B-631AD7A32737}|PersonalLibrary\\PersonalLibrary.csproj|c:\\users\\ivanov-as.natk\\desktop\\personallibrary\\personallibrary\\bookwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{888CB55D-C445-44DC-AC2B-631AD7A32737}|PersonalLibrary\\PersonalLibrary.csproj|solutionrelative:personallibrary\\bookwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{888CB55D-C445-44DC-AC2B-631AD7A32737}|PersonalLibrary\\PersonalLibrary.csproj|c:\\users\\ivanov-as.natk\\desktop\\personallibrary\\personallibrary\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{888CB55D-C445-44DC-AC2B-631AD7A32737}|PersonalLibrary\\PersonalLibrary.csproj|solutionrelative:personallibrary\\models\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov-AS.NATK\\Desktop\\PersonalLibrary\\PersonalLibrary\\BookWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PersonalLibrary\\BookWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Ivanov-AS.NATK\\Desktop\\PersonalLibrary\\PersonalLibrary\\BookWindow.xaml.cs",
+              "RelativeToolTip": "PersonalLibrary\\BookWindow.xaml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAkwEcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T08:36:31.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BookWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Ivanov-AS.NATK\\Desktop\\PersonalLibrary\\PersonalLibrary\\BookWindow.xaml",
+              "RelativeDocumentMoniker": "PersonalLibrary\\BookWindow.xaml",
+              "ToolTip": "C:\\Users\\Ivanov-AS.NATK\\Desktop\\PersonalLibrary\\PersonalLibrary\\BookWindow.xaml",
+              "RelativeToolTip": "PersonalLibrary\\BookWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-23T08:35:31.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BookRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov-AS.NATK\\Desktop\\PersonalLibrary\\PersonalLibrary\\Models\\BookRepository.cs",
+              "RelativeDocumentMoniker": "PersonalLibrary\\Models\\BookRepository.cs",
+              "ToolTip": "C:\\Users\\Ivanov-AS.NATK\\Desktop\\PersonalLibrary\\PersonalLibrary\\Models\\BookRepository.cs",
+              "RelativeToolTip": "PersonalLibrary\\Models\\BookRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T08:35:01.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Book.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov-AS.NATK\\Desktop\\PersonalLibrary\\PersonalLibrary\\Models\\Book.cs",
+              "RelativeDocumentMoniker": "PersonalLibrary\\Models\\Book.cs",
+              "ToolTip": "C:\\Users\\Ivanov-AS.NATK\\Desktop\\PersonalLibrary\\PersonalLibrary\\Models\\Book.cs",
+              "RelativeToolTip": "PersonalLibrary\\Models\\Book.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T08:34:35.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Ivanov-AS.NATK\\Desktop\\PersonalLibrary\\PersonalLibrary\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "PersonalLibrary\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Ivanov-AS.NATK\\Desktop\\PersonalLibrary\\PersonalLibrary\\MainWindow.xaml",
+              "RelativeToolTip": "PersonalLibrary\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-12-23T08:32:06.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Ivanov-AS.NATK\\Desktop\\PersonalLibrary\\PersonalLibrary\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PersonalLibrary\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Ivanov-AS.NATK\\Desktop\\PersonalLibrary\\PersonalLibrary\\MainWindow.xaml.cs",
+              "RelativeToolTip": "PersonalLibrary\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T08:32:05.175Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

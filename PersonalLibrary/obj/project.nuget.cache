@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "yvXie4R06fw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Ivanov-AS.NATK\\Desktop\\PersonalLibrary\\PersonalLibrary\\PersonalLibrary.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Ivanov-AS.NATK\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.0\\microsoft.extensions.dependencyinjection.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\Ivanov-AS.NATK\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\9.0.0\\microsoft.extensions.logging.abstractions.9.0.0.nupkg.sha512",
+    "C:\\Users\\Ivanov-AS.NATK\\.nuget\\packages\\npgsql\\10.0.1\\npgsql.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
